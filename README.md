@@ -1,6 +1,6 @@
-# p6m7g8-actions/p6-gh-pr-stale
+# p6m7g8-actions/p6-gh-pr-expire
 
-- [p6m7g8-actions/p6-gh-pr-stale](#p6m7g8-actionsp6-gh-pr-stale)
+- [p6m7g8-actions/p6-gh-pr-expire](#p6m7g8-actionsp6-gh-pr-expire)
   - [Usage](#usage)
   - [Inputs](#inputs)
   - [Issues](#issues)
